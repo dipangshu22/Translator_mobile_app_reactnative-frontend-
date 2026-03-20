@@ -20,7 +20,7 @@ import { CameraView, useCameraPermissions } from "expo-camera";
 import * as ImageManipulator from "expo-image-manipulator";
 import * as Clipboard from "expo-clipboard";
 
-const SERVER_URL = "http://10.244.239.215:5000";
+const SERVER_URL = "http://10.244.239.215:";
 
 
 
